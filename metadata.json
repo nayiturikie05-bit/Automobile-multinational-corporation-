@@ -1,0 +1,6 @@
+{
+  "name": "AUTO MOBILE MULTINATIONAL CORPORATION",
+  "description": "International automotive and mobility corporation management platform headquartered in Rwanda, spanning vehicle sales, rentals, servicing, manufacturing, logistics, finance, HR, and multilingual AI support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
